@@ -1,0 +1,1 @@
+Como nosso aplicativo recomenda cortes de cabelo baseados no tipo de rosto do usuário, tipo de cabelo e comprimento dos fios, nosso projeto fica dependente da parte da pesquisa, sendo necessário saber o que é um determinado rosto e deixar isso claro para o usuário, para que ele também possa compreender e saber identificar o seu tipo de rosto 
